@@ -17,7 +17,7 @@ in a real window, with an icon, a compact mode and a few extras.
 | macOS 11 and later | [`PopovRadio-mac.zip`](https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip) | Intel and Apple Silicon |
 | Linux x86_64 | [`popovradio-linux-x86_64.tar.gz`](https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz) | WebKitGTK 4.1, no admin rights needed |
 
-**Current version: 1.2.1**
+**Current version: 1.3.0**
 
 > ℹ️ **This repository contains no source code.** Popov Radio and its apps are free but
 > not open source: only ready-to-run programs are distributed. See [Licence](#licence).
@@ -38,11 +38,18 @@ in a real window, with an icon, a compact mode and a few extras.
 - **Three window sizes**: **FULL**; **LITE**, a compact borderless strip; **ULTRA**,
   symbols only (▶/⏸ 📌 ⤢ ✕). In LITE and ULTRA, drag the window by the **⠿** handle.
 - **📌 Always on top.**
+- **🎨 Skins**: four looks for the player — the original neon one, **DOS Tracker** (blue
+  80-column text screen, VGA font, ░▒▓ meters), **Win 3.1** (grey bevelled windows, LCD
+  displays) and **Classique 97** (dark metal player, green display). Button 🎨 SKIN or the
+  tray menu; works in LITE and ULTRA too. Original designs inspired by 90s module and MP3
+  players: no image, logo or name from those programs is used.
 - **Tray icon** (Windows and Linux): current track, play / pause, always on top, start
   with the system, autoplay, quit. Closing the window keeps the radio playing (optional).
 - **Keyboard media keys** (Windows).
 - **Single instance**, **offline fallback** (built-in copy of the player),
   **new version notice**, **Mac app menu** (⌘Q, ⌘H, ⌘M, copy / paste).
+
+![Skins](captures/skins.png)
 
 ## Installation
 
@@ -69,7 +76,7 @@ Needs WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` on Debian / Ubuntu, `webkit2gtk4.1` o
 At start-up and every 6 hours the app reads [`release/version.json`](release/version.json)
 on this page and shows a banner when a newer version exists. Downloads only come from
 this GitHub page, and nothing is installed without your consent. No account, no ads, no tracker: the app
-identifies itself as `PopovRadioWindows/1.2.1` (or `Mac`, `Linux`) only to count
+identifies itself as `PopovRadioWindows/1.3.0` (or `Mac`, `Linux`) only to count
 listeners by player type.
 
 ## Thanks

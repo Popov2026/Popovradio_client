@@ -18,7 +18,7 @@ compact et quelques fonctions en plus.
 | macOS 11 et suivants | [`PopovRadio-mac.zip`](https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip) | Intel et Apple Silicon |
 | Linux x86_64 | [`popovradio-linux-x86_64.tar.gz`](https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz) | WebKitGTK 4.1, installation sans droits administrateur |
 
-**Version actuelle : 1.2.1**
+**Version actuelle : 1.3.0**
 
 > ℹ️ **Ce dépôt ne contient pas de code source.** Popov Radio et ses applications sont des
 > logiciels gratuits mais non libres : seuls les programmes prêts à l'emploi sont
@@ -39,7 +39,7 @@ compact et quelques fonctions en plus.
 
 1. [Fonctions](#fonctions)
 2. [Installation](#installation)
-3. [Utilisation](#utilisation)
+3. [Utilisation](#utilisation) et [skins](#skins)
 4. [Mises à jour](#mises-à-jour)
 5. [Confidentialité](#confidentialité)
 6. [Questions fréquentes](#questions-fréquentes)
@@ -58,6 +58,8 @@ compact et quelques fonctions en plus.
   - **ULTRA** : les symboles seuls (▶/⏸ 📌 ⤢ ✕), à poser dans un coin de l'écran.
   En LITE et ULTRA, la fenêtre se déplace avec la poignée **⠿**.
 - **📌 Premier plan** : la fenêtre reste au-dessus des autres.
+- **🎨 Skins** : quatre habillages du lecteur, dont trois clins d'œil aux lecteurs des
+  années 90 (voir [Skins](#skins)).
 - **Icône dans la zone de notification** (Windows et Linux) : morceau en cours,
   lecture / pause, premier plan, lancement au démarrage, lecture automatique, quitter.
   Fermer la fenêtre garde la radio en fond (réglable).
@@ -124,6 +126,25 @@ l'extension « AppIndicator ».
 | **⤢** | (en ULTRA) revenir au lecteur complet |
 | **✕** | fermer (ou réduire dans la zone de notification) |
 
+## Skins
+
+Bouton **🎨 SKIN** du lecteur, ou menu de l'icône de notification → **Skin du lecteur**.
+Le choix est retenu, et fonctionne aussi en LITE et ULTRA.
+
+| Skin | Style |
+|---|---|
+| **Origine (néon)** | le lecteur de popovradio.fr |
+| **DOS Tracker** | écran texte bleu 80 colonnes, police VGA, vumètres tramés ░▒▓ |
+| **Win 3.1** | fenêtres grises en relief, bureau sarcelle, afficheurs LCD |
+| **Classique 97** | lecteur métal sombre, afficheur vert, spectre en couleurs |
+
+![Skins DOS Tracker, Win 3.1 et Classique 97](captures/skins.png)
+
+![Les skins en modes LITE et ULTRA](captures/skins_compacts.png)
+
+Les skins sont des créations originales inspirées des lecteurs de modules et de MP3 des
+années 90 : ils ne reprennent ni image, ni logo, ni nom de ces logiciels.
+
 ## Mises à jour
 
 Au démarrage puis toutes les 6 heures, l'application consulte le fichier
@@ -135,7 +156,7 @@ GitHub, et rien n'est installé sans votre accord.
 ## Confidentialité
 
 - Aucun compte, aucune publicité, aucun traceur.
-- L'application se présente au serveur comme `PopovRadioWindows/1.2.1`
+- L'application se présente au serveur comme `PopovRadioWindows/1.3.0`
   (ou `PopovRadioMac`, `PopovRadioLinux`) : cela sert uniquement à compter les auditeurs
   par type de lecteur dans les statistiques de la radio.
 - Les réglages (taille, premier plan, lancement au démarrage) restent sur votre

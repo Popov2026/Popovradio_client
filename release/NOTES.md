@@ -1,4 +1,7 @@
-## Popov Radio 1.2.1 — application de bureau
+## Popov Radio 1.3.0 — application de bureau
+
+- Nouveau : skins du lecteur (bouton 🎨 SKIN ou menu de l'icône) : DOS Tracker, Win 3.1, Classique 97, en plus de l'habillage néon d'origine.
+- Le bandeau de nouvelle version nomme le bon système (Mac, Linux).
 
 - Les programmes et les mises à jour sont pris sur cette page GitHub (plus sur le serveur de la radio).
 - Windows (x64 et ARM), Mac (Intel et Apple Silicon), Linux x86_64.
