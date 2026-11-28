@@ -18,7 +18,7 @@ compact et quelques fonctions en plus.
 | macOS 11 et suivants | [`PopovRadio-mac.zip`](https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip) | Intel et Apple Silicon |
 | Linux x86_64 | [`popovradio-linux-x86_64.tar.gz`](https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz) | WebKitGTK 4.1, installation sans droits administrateur |
 
-**Version actuelle : 1.4.0**
+**Version actuelle : 1.5.0**
 
 > ℹ️ **Ce dépôt ne contient pas de code source.** Popov Radio et ses applications sont des
 > logiciels gratuits mais non libres : seuls les programmes prêts à l'emploi sont
@@ -119,11 +119,9 @@ l'extension « AppIndicator ».
 | Bouton | Action |
 |---|---|
 | **▶ PLAY / ■ STOP** | lancer ou arrêter le flux |
-| **⊟ LITE** | passer en bandeau compact sans bordure |
-| **▪ ULTRA** | (en LITE) ne garder que les symboles |
+| **⊟ LITE / ▪ MICRO / ⤢** | un seul bouton : lecteur complet → bandeau LITE → MICRO (symboles seuls) → lecteur complet |
 | **📌** | garder la fenêtre au premier plan |
 | **⠿** | déplacer la fenêtre compacte |
-| **⤢** | (en ULTRA) revenir au lecteur complet |
 | **✕** | fermer (ou réduire dans la zone de notification) |
 
 ## Skins
@@ -174,7 +172,7 @@ GitHub, et rien n'est installé sans votre accord.
 ## Confidentialité
 
 - Aucun compte, aucune publicité, aucun traceur.
-- L'application se présente au serveur comme `PopovRadioWindows/1.4.0`
+- L'application se présente au serveur comme `PopovRadioWindows/1.5.0`
   (ou `PopovRadioMac`, `PopovRadioLinux`) : cela sert uniquement à compter les auditeurs
   par type de lecteur dans les statistiques de la radio.
 - Les réglages (taille, premier plan, lancement au démarrage) restent sur votre

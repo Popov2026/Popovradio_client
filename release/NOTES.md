@@ -1,4 +1,9 @@
-## Popov Radio 1.4.0 — application de bureau
+## Popov Radio 1.5.0 — application de bureau
+
+- Un seul bouton de taille : FULL → LITE → MICRO → FULL.
+- En LITE et MICRO, les skins DOS Tracker, Win 3.1 et Classique 97 deviennent de vrais petits lecteurs à la manière des logiciels des années 90.
+
+### 1.4.0
 
 - Nouveau : vos skins Winamp classiques (.wsz) — 🎨 SKIN → « Charger un skin .wsz… ». Affichés par Webamp (licence MIT), téléchargé depuis cdn.jsdelivr.net au premier usage.
 
