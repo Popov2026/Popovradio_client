@@ -1,4 +1,9 @@
-## Popov Radio 1.8.0 — application de bureau
+## Popov Radio 1.8.1 — application de bureau
+
+- Spectres et vumètres animés dans les lecteurs compacts.
+- Boutons de retour au lecteur complet bien visibles (DOS Tracker, Classique 97).
+
+### 1.8.0
 
 - Lecteurs compacts Classique 97 (lecteur MP3 classique) et DOS Tracker (écran à la manière d'Open Cubic Player) revus d'après les originaux.
 
