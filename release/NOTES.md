@@ -1,4 +1,8 @@
-## Popov Radio 1.5.0 — application de bureau
+## Popov Radio 1.6.0 — application de bureau
+
+- Les habillages sont partagés avec le site popovradio.fr (même fichier de style).
+
+### 1.5.0
 
 - Un seul bouton de taille : FULL → LITE → MICRO → FULL.
 - En LITE et MICRO, les skins DOS Tracker, Win 3.1 et Classique 97 deviennent de vrais petits lecteurs à la manière des logiciels des années 90.
