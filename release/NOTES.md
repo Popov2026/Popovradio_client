@@ -1,4 +1,8 @@
-## Popov Radio 1.8.1 — application de bureau
+## Popov Radio 1.8.2 — application de bureau
+
+- DOS Tracker réduit : les boutons micro / FULL / ✕ de la barre du haut fonctionnent sous Windows.
+
+### 1.8.1
 
 - Spectres et vumètres animés dans les lecteurs compacts.
 - Boutons de retour au lecteur complet bien visibles (DOS Tracker, Classique 97).
