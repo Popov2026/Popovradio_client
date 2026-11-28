@@ -1,0 +1,99 @@
+# Popov Radio — desktop app (Windows, Mac, Linux)
+
+[Français](README.md) | **English**
+
+**[Popov Radio](https://popovradio.fr)** is a 24/7 French web radio devoted to electronic
+music, the demoscene and chip music: Amiga modules (`.mod`, `.xm`, `.s3m`), Commodore 64
+SID, Atari ST YM, video game remixes… hosted by synthetic-voice presenters who introduce
+the tracks live.
+
+This page presents the **desktop app**: the [popovradio.fr](https://popovradio.fr) player
+in a real window, with an icon, a compact mode and a few extras.
+
+| System | File | Note |
+|---|---|---|
+| Windows 10 / 11 (64-bit) | `PopovRadio.exe` | no installer: a single file |
+| Windows 11 ARM | `PopovRadio-arm64.exe` | Surface Pro X, Snapdragon… |
+| macOS 11 and later | `PopovRadio-mac.zip` | Intel and Apple Silicon |
+| Linux x86_64 | `popovradio-linux-x86_64.tar.gz` | WebKitGTK 4.1, no admin rights needed |
+
+**Current version: 1.2.0**
+
+> ℹ️ **This repository contains no source code.** Popov Radio and its apps are free but
+> not open source: only ready-to-run programs are distributed. See [Licence](#licence).
+
+### Download
+
+- From the site: the **⬇ APP** button of the player on [popovradio.fr](https://popovradio.fr)
+  (it offers the right file for your system), or
+  [popovradio.fr/client/](https://popovradio.fr/client/).
+- From the **[Releases](../../releases)** page of this repository.
+
+![The Popov Radio player](captures/lecteur.png)
+
+## Features
+
+- **The whole popovradio.fr player**: live stream, current and upcoming track, history,
+  votes, oscilloscope and VU meters, sleep timer.
+- **Three window sizes**: **FULL**; **LITE**, a compact borderless strip; **ULTRA**,
+  symbols only (▶/⏸ 📌 ⤢ ✕). In LITE and ULTRA, drag the window by the **⠿** handle.
+- **📌 Always on top.**
+- **Tray icon** (Windows and Linux): current track, play / pause, always on top, start
+  with the system, autoplay, quit. Closing the window keeps the radio playing (optional).
+- **Keyboard media keys** (Windows).
+- **Single instance**, **offline fallback** (built-in copy of the player),
+  **new version notice**, **Mac app menu** (⌘Q, ⌘H, ⌘M, copy / paste).
+
+## Installation
+
+**Windows**: run `PopovRadio.exe`. If SmartScreen says "Windows protected your PC", click
+**More info** then **Run anyway** (the program is not signed with a paid certificate).
+Uses Microsoft Edge WebView2, already present on up-to-date Windows 10 and 11.
+
+**Mac**: unzip, drag **Popov Radio** to **Applications**, then on first launch
+**right-click → Open** (the app is not notarized). On macOS 15: **System Settings →
+Privacy & Security → Open Anyway**.
+
+**Linux**:
+
+```sh
+tar xzf popovradio-linux-x86_64.tar.gz
+cd popovradio-linux-x86_64 && ./installer.sh
+```
+
+Needs WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` on Debian / Ubuntu, `webkit2gtk4.1` on Fedora,
+`webkit2gtk-4.1` on Arch). Uninstall with `./desinstaller.sh`.
+
+## Updates and privacy
+
+At start-up and every 6 hours the app reads `https://popovradio.fr/client/version.json`
+and shows a banner when a newer version exists. It only downloads from `popovradio.fr`
+and installs nothing without your consent. No account, no ads, no tracker: the app
+identifies itself as `PopovRadioWindows/1.2.0` (or `Mac`, `Linux`) only to count
+listeners by player type.
+
+## Thanks
+
+Popov Radio would be nothing without the music. A huge thank you to the sites and artists
+who gave their **permission to broadcast**:
+
+- **[RKO — Remix.Kwed.Org](https://remix.kwed.org)**: the reference for Commodore 64
+  music remixes;
+- **[AmigaRemix](https://amigaremix.com)**: remixes of Amiga music;
+- **C64 Remix**: Commodore 64 music remixes;
+- **[OverClocked ReMix](https://ocremix.org)**: the long-standing video game remix
+  community;
+- **Gibs**.
+
+The tracks remain the property of their authors and are broadcast with the agreement of
+these sites and artists. Thanks also to all the demoscene musicians whose modules are on
+air.
+
+- **Anthropic Claude**, for help with the code.
+- **Popov Radio**: Popov2026.
+
+## Licence
+
+**Freeware, proprietary.** © 2026 Popov2026. All rights reserved. Free to download and
+use; the source code is not published; decompiling, modifying or selling the programs is
+not permitted. Provided "as is", without warranty. Full text: [`LICENCE.txt`](LICENCE.txt).

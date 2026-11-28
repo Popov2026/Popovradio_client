@@ -1,0 +1,28 @@
+POPOV RADIO — APPLICATION DE BUREAU
+Licence d'utilisation (logiciel gratuit, propriétaire)
+© 2026 Popov2026. Tous droits réservés.
+
+1. Vous pouvez télécharger, installer et utiliser gratuitement les programmes
+   Popov Radio (Windows, Mac, Linux) sur autant d'ordinateurs que vous le
+   souhaitez, pour un usage personnel ou professionnel.
+2. Vous pouvez partager le lien de la page officielle ou de https://popovradio.fr.
+   La redistribution des fichiers eux-mêmes n'est autorisée que sans
+   modification et gratuitement.
+3. Le code source n'est pas publié. Il est interdit de décompiler, désassembler,
+   modifier ou revendre les programmes, sauf dans la mesure où la loi
+   applicable l'autorise expressément.
+4. Les morceaux diffusés par la radio restent la propriété de leurs auteurs ;
+   l'application ne donne aucun droit sur ces œuvres.
+5. LE LOGICIEL EST FOURNI « TEL QUEL », SANS GARANTIE D'AUCUNE SORTE. L'AUTEUR NE
+   PEUT ÊTRE TENU RESPONSABLE D'AUCUN DOMMAGE LIÉ À SON UTILISATION.
+
+---
+
+POPOV RADIO — DESKTOP APPLICATION
+Licence (freeware, proprietary). © 2026 Popov2026. All rights reserved.
+
+You may download, install and use the programs free of charge. You may
+redistribute the files only unmodified and free of charge. The source code is
+not published; decompiling, modifying or selling the programs is not permitted
+except where the law expressly allows it. The software is provided "as is",
+without warranty of any kind.
