@@ -17,7 +17,7 @@ in a real window, with an icon, a compact mode and a few extras.
 | macOS 11 and later | [`PopovRadio-mac.zip`](https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip) | Intel and Apple Silicon |
 | Linux x86_64 | [`popovradio-linux-x86_64.tar.gz`](https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz) | WebKitGTK 4.1, no admin rights needed |
 
-**Current version: 1.3.0**
+**Current version: 1.4.0**
 
 > ℹ️ **This repository contains no source code.** Popov Radio and its apps are free but
 > not open source: only ready-to-run programs are distributed. See [Licence](#licence).
@@ -43,6 +43,12 @@ in a real window, with an icon, a compact mode and a few extras.
   displays) and **Classique 97** (dark metal player, green display). Button 🎨 SKIN or the
   tray menu; works in LITE and ULTRA too. Original designs inspired by 90s module and MP3
   players: no image, logo or name from those programs is used.
+- **Your own classic Winamp skins (.wsz)**: 🎨 SKIN → 📂 *Charger un skin .wsz…*. The window
+  becomes the skin's player at its exact size; ▶/■, the tray icon and media keys control the
+  radio; ✕ goes back to the previous skin. The skin player,
+  [Webamp](https://github.com/captbaritone/webamp) (MIT licence), is downloaded from
+  cdn.jsdelivr.net with an integrity check when you first pick a `.wsz` (Internet connection
+  needed). No `.wsz` skin is supplied; Popov Radio is not affiliated with Winamp.
 - **Tray icon** (Windows and Linux): current track, play / pause, always on top, start
   with the system, autoplay, quit. Closing the window keeps the radio playing (optional).
 - **Keyboard media keys** (Windows).
@@ -76,7 +82,7 @@ Needs WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` on Debian / Ubuntu, `webkit2gtk4.1` o
 At start-up and every 6 hours the app reads [`release/version.json`](release/version.json)
 on this page and shows a banner when a newer version exists. Downloads only come from
 this GitHub page, and nothing is installed without your consent. No account, no ads, no tracker: the app
-identifies itself as `PopovRadioWindows/1.3.0` (or `Mac`, `Linux`) only to count
+identifies itself as `PopovRadioWindows/1.4.0` (or `Mac`, `Linux`) only to count
 listeners by player type.
 
 ## Thanks
@@ -96,6 +102,8 @@ The tracks remain the property of their authors and are broadcast with the agree
 these sites and artists. Thanks also to all the demoscene musicians whose modules are on
 air.
 
+- **[Webamp](https://github.com/captbaritone/webamp)** (Jordan Eldredge and contributors,
+  MIT licence), which displays `.wsz` skins.
 - **Anthropic Claude**, for help with the code.
 - **Popov Radio**: Popov2026.
 

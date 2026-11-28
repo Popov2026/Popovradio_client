@@ -1,4 +1,8 @@
-## Popov Radio 1.3.0 — application de bureau
+## Popov Radio 1.4.0 — application de bureau
+
+- Nouveau : vos skins Winamp classiques (.wsz) — 🎨 SKIN → « Charger un skin .wsz… ». Affichés par Webamp (licence MIT), téléchargé depuis cdn.jsdelivr.net au premier usage.
+
+### 1.3.0
 
 - Nouveau : skins du lecteur (bouton 🎨 SKIN ou menu de l'icône) : DOS Tracker, Win 3.1, Classique 97, en plus de l'habillage néon d'origine.
 - Le bandeau de nouvelle version nomme le bon système (Mac, Linux).

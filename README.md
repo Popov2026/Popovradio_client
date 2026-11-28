@@ -18,7 +18,7 @@ compact et quelques fonctions en plus.
 | macOS 11 et suivants | [`PopovRadio-mac.zip`](https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip) | Intel et Apple Silicon |
 | Linux x86_64 | [`popovradio-linux-x86_64.tar.gz`](https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz) | WebKitGTK 4.1, installation sans droits administrateur |
 
-**Version actuelle : 1.3.0**
+**Version actuelle : 1.4.0**
 
 > ℹ️ **Ce dépôt ne contient pas de code source.** Popov Radio et ses applications sont des
 > logiciels gratuits mais non libres : seuls les programmes prêts à l'emploi sont
@@ -145,6 +145,24 @@ Le choix est retenu, et fonctionne aussi en LITE et ULTRA.
 Les skins sont des créations originales inspirées des lecteurs de modules et de MP3 des
 années 90 : ils ne reprennent ni image, ni logo, ni nom de ces logiciels.
 
+### Vos skins Winamp classiques (.wsz)
+
+**🎨 SKIN → 📂 Charger un skin .wsz…** puis choisissez un fichier `.wsz` (par exemple sur
+[skins.webamp.org](https://skins.webamp.org), qui en recense des dizaines de milliers).
+
+- La fenêtre devient le lecteur du skin, à sa taille exacte ; déplacez-la par sa barre de
+  titre. Le titre en cours défile dans l'afficheur.
+- ▶ / ■ du skin, l'icône de notification et les touches multimédia pilotent la radio.
+- Le bouton ✕ du skin revient au skin précédent ; ─ range la fenêtre près de l'horloge.
+- Vos skins sont gardés (8 Mo au plus chacun) et listés dans le menu 🎨 et dans le menu
+  de l'icône ; **🗑 Retirer** efface celui qui est affiché.
+- Une connexion Internet est nécessaire : le lecteur qui affiche ces skins,
+  [Webamp](https://github.com/captbaritone/webamp) (licence MIT), est téléchargé depuis
+  cdn.jsdelivr.net au premier skin choisi, avec contrôle d'intégrité.
+
+Popov Radio ne fournit aucun skin `.wsz` : ce sont vos fichiers. Winamp est une marque de
+ses propriétaires ; Popov Radio n'y est pas affilié.
+
 ## Mises à jour
 
 Au démarrage puis toutes les 6 heures, l'application consulte le fichier
@@ -156,7 +174,7 @@ GitHub, et rien n'est installé sans votre accord.
 ## Confidentialité
 
 - Aucun compte, aucune publicité, aucun traceur.
-- L'application se présente au serveur comme `PopovRadioWindows/1.3.0`
+- L'application se présente au serveur comme `PopovRadioWindows/1.4.0`
   (ou `PopovRadioMac`, `PopovRadioLinux`) : cela sert uniquement à compter les auditeurs
   par type de lecteur dans les statistiques de la radio.
 - Les réglages (taille, premier plan, lancement au démarrage) restent sur votre
@@ -194,6 +212,8 @@ Les morceaux restent la propriété de leurs auteurs ; leur diffusion sur Popov 
 fait avec l'accord de ces sites et artistes. Merci aussi à tous les musiciens de la scène
 démo dont les modules tournent à l'antenne.
 
+- **[Webamp](https://github.com/captbaritone/webamp)** (Jordan Eldredge et contributeurs,
+  licence MIT), pour l'affichage des skins `.wsz`.
 - **Anthropic Claude**, pour son aide sur le code.
 - **Popov Radio** : Popov2026.
 
