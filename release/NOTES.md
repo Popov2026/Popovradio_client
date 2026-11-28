@@ -1,4 +1,8 @@
-## Popov Radio 1.8.2 — application de bureau
+## Popov Radio 1.8.3 — application de bureau
+
+- DOS Tracker en MICRO : les boutons ▲ et FULL restent toujours visibles (même si la police VGA n'est pas chargée).
+
+### 1.8.2
 
 - DOS Tracker réduit : les boutons micro / FULL / ✕ de la barre du haut fonctionnent sous Windows.
 
