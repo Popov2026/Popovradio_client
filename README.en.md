@@ -27,7 +27,7 @@ in a real window, with an icon, a compact mode and a few extras.
 - From the site: the **⬇ APP** button of the player on [popovradio.fr](https://popovradio.fr)
   (it offers the right file for your system), or
   [popovradio.fr/client/](https://popovradio.fr/client/).
-- From the **[Releases](../../releases)** page of this repository.
+- From the **[`release/`](release/)** folder of this repository (click a file, then the download icon).
 
 ![The Popov Radio player](captures/lecteur.png)
 
@@ -80,10 +80,10 @@ who gave their **permission to broadcast**:
 - **[RKO — Remix.Kwed.Org](https://remix.kwed.org)**: the reference for Commodore 64
   music remixes;
 - **[AmigaRemix](https://amigaremix.com)**: remixes of Amiga music;
-- **C64 Remix**: Commodore 64 music remixes;
+- **[Remix64 — C64 Remix](https://remix64.com)**: Commodore 64 music remixes;
 - **[OverClocked ReMix](https://ocremix.org)**: the long-standing video game remix
   community;
-- **Gibs**.
+- **[Gibs](https://www.youtube.com/@gibs2b)**.
 
 The tracks remain the property of their authors and are broadcast with the agreement of
 these sites and artists. Thanks also to all the demoscene musicians whose modules are on

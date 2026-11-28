@@ -29,7 +29,7 @@ compact et quelques fonctions en plus.
 - Depuis le site : bouton **⬇ APP** du lecteur sur [popovradio.fr](https://popovradio.fr)
   (il propose directement le bon fichier selon votre système), ou
   [popovradio.fr/client/](https://popovradio.fr/client/).
-- Depuis la page **[Releases](../../releases)** de ce dépôt.
+- Depuis le dossier **[`release/`](release/)** de ce dépôt (cliquez sur un fichier puis sur l'icône de téléchargement).
 
 ![Le lecteur Popov Radio](captures/lecteur.png)
 
@@ -147,7 +147,7 @@ n'installe rien sans votre accord.
 l'icône de notification, ou appuyez sur ▶ PLAY.
 
 **L'antivirus bloque le fichier.** C'est fréquent pour les programmes récents et non
-signés. Le fichier officiel ne vient que de `popovradio.fr` ou de la page Releases de ce
+signés. Le fichier officiel ne vient que de `popovradio.fr` ou du dossier `release/` de ce
 dépôt.
 
 **Sous Wayland, la fenêtre compacte ne retient pas sa position.** C'est une limite de
@@ -164,10 +164,10 @@ qui ont donné leur **accord de diffusion** :
 - **[RKO — Remix.Kwed.Org](https://remix.kwed.org)** : la référence des remix de musiques
   du Commodore 64 ;
 - **[AmigaRemix](https://amigaremix.com)** : les remix des musiques de l'Amiga ;
-- **C64 Remix** : remix des musiques du Commodore 64 ;
+- **[Remix64 — C64 Remix](https://remix64.com)** : remix des musiques du Commodore 64 ;
 - **[OverClocked ReMix](https://ocremix.org)** : la communauté historique des remix de
   musiques de jeux vidéo ;
-- **Gibs**.
+- **[Gibs](https://www.youtube.com/@gibs2b)**.
 
 Les morceaux restent la propriété de leurs auteurs ; leur diffusion sur Popov Radio se
 fait avec l'accord de ces sites et artistes. Merci aussi à tous les musiciens de la scène
