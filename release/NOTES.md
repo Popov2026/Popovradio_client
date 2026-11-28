@@ -1,4 +1,8 @@
-## Popov Radio 1.7.0 — application de bureau
+## Popov Radio 1.8.0 — application de bureau
+
+- Lecteurs compacts Classique 97 (lecteur MP3 classique) et DOS Tracker (écran à la manière d'Open Cubic Player) revus d'après les originaux.
+
+### 1.7.0
 
 - Skin Win 3.1 en LITE : lecteur compact à la manière de Mod4Win (afficheur matriciel, chiffres à segments, touches de transport, vumètre PREAMP).
 
