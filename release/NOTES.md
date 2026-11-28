@@ -1,4 +1,8 @@
-## Popov Radio 1.6.0 — application de bureau
+## Popov Radio 1.7.0 — application de bureau
+
+- Skin Win 3.1 en LITE : lecteur compact à la manière de Mod4Win (afficheur matriciel, chiffres à segments, touches de transport, vumètre PREAMP).
+
+### 1.6.0
 
 - Les habillages sont partagés avec le site popovradio.fr (même fichier de style).
 

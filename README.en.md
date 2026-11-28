@@ -17,7 +17,7 @@ in a real window, with an icon, a compact mode and a few extras.
 | macOS 11 and later | [`PopovRadio-mac.zip`](https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip) | Intel and Apple Silicon |
 | Linux x86_64 | [`popovradio-linux-x86_64.tar.gz`](https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz) | WebKitGTK 4.1, no admin rights needed |
 
-**Current version: 1.6.0**
+**Current version: 1.7.0**
 
 > ℹ️ **This repository contains no source code.** Popov Radio and its apps are free but
 > not open source: only ready-to-run programs are distributed. See [Licence](#licence).
@@ -82,7 +82,7 @@ Needs WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` on Debian / Ubuntu, `webkit2gtk4.1` o
 At start-up and every 6 hours the app reads [`release/version.json`](release/version.json)
 on this page and shows a banner when a newer version exists. Downloads only come from
 this GitHub page, and nothing is installed without your consent. No account, no ads, no tracker: the app
-identifies itself as `PopovRadioWindows/1.6.0` (or `Mac`, `Linux`) only to count
+identifies itself as `PopovRadioWindows/1.7.0` (or `Mac`, `Linux`) only to count
 listeners by player type.
 
 ## Thanks
