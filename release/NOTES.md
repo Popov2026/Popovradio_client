@@ -1,0 +1,13 @@
+## Popov Radio 1.2.0 — application de bureau
+
+- Windows (x64 et ARM), Mac (Intel et Apple Silicon), Linux x86_64.
+- Modes LITE (bandeau sans bordure) et ULTRA (symboles seuls), bouton 📌 premier plan.
+- Annonce des nouvelles versions au démarrage puis toutes les 6 heures.
+- Icône dans la zone de notification (Windows, Linux), touches multimédia (Windows).
+
+### Fichiers
+- `PopovRadio.exe` : Windows 10 / 11, 64 bits.
+- `PopovRadio-arm64.exe` : Windows 11 ARM.
+- `PopovRadio-mac.zip` : macOS 11 et suivants (clic droit → Ouvrir au premier lancement).
+- `popovradio-linux-x86_64.tar.gz` : Linux, puis `./installer.sh`.
+- `SHA256SUMS.txt` : empreintes SHA-256 pour vérifier les téléchargements.
