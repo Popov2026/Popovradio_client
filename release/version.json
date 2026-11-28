@@ -1,8 +1,8 @@
 {
-  "version": "1.8.3",
+  "version": "1.9.0",
   "url": "https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio.exe",
   "url_arm64": "https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-arm64.exe",
   "url_mac": "https://github.com/Popov2026/Popovradio_client/raw/main/release/PopovRadio-mac.zip",
   "url_linux": "https://github.com/Popov2026/Popovradio_client/raw/main/release/popovradio-linux-x86_64.tar.gz",
-  "notes": "Popov Radio 1.8.3 pour Windows, Mac et Linux."
+  "notes": "Popov Radio 1.9.0 pour Windows, Mac et Linux."
 }

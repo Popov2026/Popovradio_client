@@ -1,4 +1,8 @@
-## Popov Radio 1.8.3 — application de bureau
+## Popov Radio 1.9.0 — application de bureau
+
+- Deux boutons distincts partout : _ réduit près de l'horloge (la radio continue), ✕ ferme vraiment l'application.
+
+### 1.8.3
 
 - DOS Tracker en MICRO : les boutons ▲ et FULL restent toujours visibles (même si la police VGA n'est pas chargée).
 
