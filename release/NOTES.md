@@ -1,5 +1,6 @@
-## Popov Radio 1.2.0 — application de bureau
+## Popov Radio 1.2.1 — application de bureau
 
+- Les programmes et les mises à jour sont pris sur cette page GitHub (plus sur le serveur de la radio).
 - Windows (x64 et ARM), Mac (Intel et Apple Silicon), Linux x86_64.
 - Modes LITE (bandeau sans bordure) et ULTRA (symboles seuls), bouton 📌 premier plan.
 - Annonce des nouvelles versions au démarrage puis toutes les 6 heures.
